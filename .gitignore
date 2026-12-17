@@ -1,0 +1,16 @@
+# Environnement
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Données lourdes
+data/raw/*
+data/generated/*
+!data/raw/.gitkeep
+!data/generated/.gitkeep
+
+# Docker / OS / IDE
+.DS_Store
+.idea/
+.vscode/
